@@ -1,0 +1,1001 @@
+customer_id,tenure,MonthlyCharges,Contract,Churn
+7590-VHVEG,1,29.85,Month-to-month,"No"
+5575-GNVDE,34,56.95,"One year","No"
+3668-QPYBK,2,53.85,Month-to-month,"Yes"
+7795-CFOCW,45,42.30,"One year","No"
+9237-HQITU,2,70.70,Month-to-month,"Yes"
+9305-CDSKC,8,99.65,Month-to-month,"Yes"
+1452-KIOVK,22,89.10,Month-to-month,"No"
+6713-OKOMC,10,29.75,Month-to-month,"No"
+7892-POOKP,28,104.80,Month-to-month,"Yes"
+6388-TABGU,62,56.15,"One year","No"
+9763-GRSKD,13,49.95,Month-to-month,"No"
+7469-LKBCI,16,18.95,"Two year","No"
+8091-TTVAX,58,100.35,"One year","No"
+0280-XJGEX,49,103.70,Month-to-month,"Yes"
+5129-JLPIS,25,105.50,Month-to-month,"No"
+3655-SNQYZ,69,113.25,"Two year","No"
+8191-XWSZG,52,20.65,"One year","No"
+9959-WOFKT,71,106.70,"Two year","No"
+4190-MFLUW,10,55.20,Month-to-month,"Yes"
+4183-MYFRB,21,90.05,Month-to-month,"No"
+8779-QRDMV,1,39.65,Month-to-month,"Yes"
+1680-VDCWW,12,19.80,"One year","No"
+1066-JKSGK,1,20.15,Month-to-month,"Yes"
+3638-WEABW,58,59.90,"Two year","No"
+6322-HRPFA,49,59.60,Month-to-month,"No"
+6865-JZNKO,30,55.30,Month-to-month,"No"
+6467-CHFZW,47,99.35,Month-to-month,"Yes"
+8665-UTDHZ,1,30.20,Month-to-month,"Yes"
+5248-YGIJN,72,90.25,"Two year","No"
+8773-HHUOZ,17,64.70,Month-to-month,"Yes"
+3841-NFECX,71,96.35,"Two year","No"
+4929-XIHVW,2,95.50,Month-to-month,"No"
+6827-IEAUQ,27,66.15,"One year","No"
+7310-EGVHZ,1,20.20,Month-to-month,"No"
+3413-BMNZE,1,45.25,Month-to-month,"No"
+6234-RAAPL,72,99.90,"Two year","No"
+6047-YHPVI,5,69.70,Month-to-month,"Yes"
+6572-ADKRS,46,74.80,Month-to-month,"No"
+5380-WJKOV,34,106.35,Month-to-month,"Yes"
+8168-UQWWF,11,97.85,Month-to-month,"Yes"
+8865-TNMNX,10,49.55,"One year","No"
+9489-DEDVP,70,69.20,"Two year","No"
+9867-JCZSP,17,20.75,"One year","No"
+4671-VJLCL,63,79.85,"Two year","No"
+4080-IIARD,13,76.20,Month-to-month,"No"
+3714-NTNFO,49,84.50,Month-to-month,"No"
+5948-UJZLF,2,49.25,Month-to-month,"No"
+7760-OYPDY,2,80.65,Month-to-month,"Yes"
+7639-LIAYI,52,79.75,"Two year","No"
+2954-PIBKO,69,64.15,"Two year","No"
+8012-SOUDQ,43,90.25,Month-to-month,"No"
+9420-LOJKX,15,99.10,Month-to-month,"Yes"
+6575-SUVOI,25,69.50,Month-to-month,"No"
+7495-OOKFY,8,80.65,Month-to-month,"Yes"
+4667-QONEA,60,74.85,"One year","No"
+1658-BYGOY,18,95.45,Month-to-month,"Yes"
+8769-KKTPH,63,99.65,"One year","No"
+5067-XJQFU,66,108.45,"One year","No"
+3957-SQXML,34,24.95,"Two year","No"
+5954-BDFSG,72,107.50,"Two year","No"
+0434-CSFON,47,100.50,Month-to-month,"No"
+1215-FIGMP,60,89.90,Month-to-month,"No"
+0526-SXDJP,72,42.10,"Two year","No"
+0557-ASKVU,18,54.40,"One year","No"
+5698-BQJOH,9,94.40,Month-to-month,"Yes"
+5122-CYFXA,3,75.30,Month-to-month,"No"
+8627-ZYGSZ,47,78.90,"One year","No"
+3410-YOQBQ,31,79.20,"Two year","No"
+3170-NMYVV,50,20.15,"Two year","No"
+7410-OIEDU,10,79.85,Month-to-month,"No"
+2273-QCKXA,1,49.05,Month-to-month,"No"
+0731-EBJQB,52,20.40,"One year","No"
+1891-QRQSA,64,111.60,"Two year","No"
+8028-PNXHQ,62,24.25,"Two year","No"
+5630-AHZIL,3,64.50,Month-to-month,"No"
+2673-CXQEU,56,110.50,"One year","No"
+6416-JNVRK,46,55.65,"One year","No"
+5590-ZSKRV,8,54.65,Month-to-month,"No"
+0191-ZHSKZ,30,74.75,Month-to-month,"No"
+3887-PBQAO,45,25.90,"One year","No"
+5919-TMRGD,1,79.35,Month-to-month,"Yes"
+8108-UXRQN,11,50.55,Month-to-month,"No"
+9191-MYQKX,7,75.15,Month-to-month,"Yes"
+9919-YLNNG,42,103.80,Month-to-month,"No"
+0318-ZOPWS,49,20.15,"Two year","No"
+4445-ZJNMU,9,99.30,Month-to-month,"No"
+4808-YNLEU,35,62.15,"One year","No"
+1862-QRWPE,48,20.65,"Two year","No"
+2796-NNUFI,46,19.95,"Two year","No"
+3016-KSVCP,29,33.75,Month-to-month,"No"
+4767-HZZHQ,30,82.05,Month-to-month,"No"
+2424-WVHPL,1,74.70,Month-to-month,"No"
+7233-PAHHL,66,84.00,"Two year","No"
+6067-NGCEU,65,111.05,Month-to-month,"No"
+9848-JQJTX,72,100.90,"Two year","No"
+8637-XJIVR,12,78.95,Month-to-month,"Yes"
+9803-FTJCG,71,66.85,"One year","No"
+0278-YXOOG,5,21.05,Month-to-month,"Yes"
+3212-KXOCR,52,21.00,"Two year","No"
+4598-XLKNJ,25,98.50,Month-to-month,"Yes"
+6380-ARCEH,1,20.20,Month-to-month,"No"
+3679-XASPY,1,19.45,Month-to-month,"No"
+7123-WQUHX,38,95.00,"One year","No"
+5386-THSLQ,66,45.55,"One year","No"
+3192-NQECA,68,110.00,"Two year","Yes"
+6180-YBIQI,5,24.30,Month-to-month,"No"
+6728-DKUCO,72,104.15,"One year","No"
+9750-BOOHV,32,30.15,"One year","No"
+8597-CWYHH,43,94.35,"One year","No"
+2848-YXSMW,72,19.40,"Two year","No"
+0486-HECZI,55,96.75,Month-to-month,"Yes"
+4549-ZDQYY,52,57.95,"One year","No"
+5712-AHQNN,43,91.65,Month-to-month,"No"
+4846-WHAFZ,37,76.50,Month-to-month,"Yes"
+5256-SKJGO,64,54.60,"Two year","No"
+3071-VBYPO,3,89.85,Month-to-month,"No"
+9560-BBZXK,36,31.05,"Two year","No"
+5299-RULOA,10,100.25,Month-to-month,"Yes"
+8402-OOOHJ,41,20.65,"Two year","No"
+9445-ZUEQE,27,85.20,Month-to-month,"No"
+1091-SOZGA,56,99.80,"One year","No"
+2928-HLDBA,6,20.70,Month-to-month,"No"
+0404-SWRVG,3,74.40,Month-to-month,"Yes"
+6497-TILVL,7,50.70,Month-to-month,"No"
+7219-TLZHO,4,20.85,Month-to-month,"No"
+4622-YNKIJ,33,88.95,"Two year","No"
+4412-YLTKF,27,78.05,Month-to-month,"Yes"
+6734-PSBAW,72,23.55,"Two year","No"
+3930-ZGWVE,1,19.75,Month-to-month,"No"
+2639-UGMAZ,71,56.45,"One year","No"
+2876-GZYZC,13,85.95,Month-to-month,"No"
+6207-WIOLX,25,58.60,Month-to-month,"Yes"
+8587-XYZSF,67,50.55,"Two year","No"
+3091-FYHKI,1,35.45,Month-to-month,"Yes"
+2372-HWUHI,2,44.35,Month-to-month,"Yes"
+7799-LGRDP,43,25.70,"Two year","No"
+7850-VWJUU,23,75.00,Month-to-month,"No"
+3774-VBNXY,64,20.20,"Two year","No"
+6217-KDYWC,57,19.60,"Two year","No"
+0390-DCFDQ,1,70.45,Month-to-month,"Yes"
+3146-MSEGF,72,88.05,"Two year","No"
+4080-OGPJL,8,71.15,Month-to-month,"Yes"
+1095-WGNGG,61,101.05,"Two year","No"
+2636-SJDOU,64,84.30,"One year","No"
+1131-QQZEB,71,23.95,"Two year","No"
+5716-EZXZN,65,99.05,"Two year","No"
+6837-BJYDQ,3,19.60,"One year","No"
+2135-RXIHG,1,45.65,Month-to-month,"Yes"
+6440-DKQGE,30,64.50,"One year","No"
+3466-BYAVD,15,69.50,Month-to-month,"No"
+3780-YVMFA,8,68.55,Month-to-month,"No"
+3874-EQOEP,7,95.00,Month-to-month,"Yes"
+1679-JRFBR,70,108.15,"One year","No"
+9073-ZZIAY,62,86.10,"Two year","No"
+3077-RSNTJ,6,19.70,Month-to-month,"No"
+6551-GNYDG,14,80.90,Month-to-month,"No"
+9167-APMXZ,22,84.15,Month-to-month,"No"
+2749-CTKAJ,22,20.15,"One year","No"
+6371-NZYEG,16,64.25,"Two year","No"
+7554-NEWDD,10,25.70,"Two year","No"
+8992-VONJD,13,56.00,Month-to-month,"No"
+0867-MKZVY,20,82.40,Month-to-month,"Yes"
+4482-EWFMI,2,69.70,Month-to-month,"No"
+4648-YPBTM,53,73.90,"Two year","No"
+2907-ILJBN,11,20.60,"One year","No"
+6345-FZOQH,69,19.90,"Two year","No"
+3376-BMGFE,4,70.90,Month-to-month,"Yes"
+5997-OPVFA,72,89.05,"Two year","No"
+3445-HXXGF,58,45.30,Month-to-month,"Yes"
+1159-WFSGR,16,20.40,Month-to-month,"No"
+7654-YWJUF,43,84.25,"One year","No"
+1875-QIVME,2,104.40,Month-to-month,"Yes"
+6727-IOTLZ,14,81.95,"Two year","No"
+0691-JVSYA,53,94.85,"One year","Yes"
+5918-VUKWP,32,20.55,"One year","No"
+1744-JHKYS,34,24.70,Month-to-month,"No"
+2656-FMOKZ,15,74.45,Month-to-month,"Yes"
+2070-FNEXE,7,76.45,Month-to-month,"Yes"
+5947-SGKCL,15,105.35,Month-to-month,"No"
+3712-PKXZA,61,20.55,"One year","No"
+6317-YPKDH,1,29.95,Month-to-month,"Yes"
+6582-OIVSP,1,45.30,Month-to-month,"No"
+9367-WXLCH,8,84.50,Month-to-month,"Yes"
+5524-KHNJP,33,74.75,"One year","No"
+1918-ZBFQJ,13,79.25,Month-to-month,"Yes"
+1024-GUALD,1,24.80,Month-to-month,"Yes"
+4827-USJHP,20,51.80,Month-to-month,"No"
+8167-GJLRN,3,30.40,Month-to-month,"No"
+0956-SYCWG,13,19.65,"One year","No"
+8017-UVSZU,40,56.60,Month-to-month,"No"
+7100-FQPRV,43,71.90,"One year","No"
+2472-OVKUP,6,91.00,Month-to-month,"Yes"
+2984-RGEYA,69,19.75,"Two year","No"
+9680-NIAUV,72,109.70,"Two year","No"
+2146-EGVDT,59,19.30,"Two year","No"
+2604-IJPDU,20,96.55,Month-to-month,"No"
+9178-JHUVJ,24,24.10,"Two year","No"
+6168-YBYNP,59,111.35,Month-to-month,"No"
+7255-SSFBC,72,112.25,"Two year","No"
+3645-DEYGF,1,20.75,Month-to-month,"No"
+9323-HGFWY,27,101.90,"One year","No"
+8544-GOQSH,14,80.05,Month-to-month,"No"
+3363-DTIVD,71,105.55,"Two year","No"
+7018-WBJNK,13,78.30,Month-to-month,"No"
+9142-KZXOP,44,68.85,Month-to-month,"No"
+7674-YTAFD,33,79.95,"One year","No"
+6348-SNFUS,72,55.45,"Two year","No"
+1285-OKIPP,1,79.90,Month-to-month,"Yes"
+7825-ECJRF,19,106.60,Month-to-month,"Yes"
+1347-KTTTA,64,102.45,"One year","No"
+7841-TZDMQ,2,46.00,Month-to-month,"Yes"
+4195-NZGTA,1,25.25,Month-to-month,"No"
+7157-SMCFK,61,19.75,"Two year","No"
+4709-LKHYG,29,20.00,"One year","No"
+2504-DSHIH,23,86.80,Month-to-month,"No"
+0699-NDKJM,57,58.75,Month-to-month,"No"
+9286-BHDQG,72,45.25,"Two year","No"
+0230-WEQUW,66,56.60,"Two year","No"
+2040-LDIWQ,65,84.20,"Two year","No"
+6496-JDSSB,8,80.00,Month-to-month,"No"
+9408-SSNVZ,4,70.15,Month-to-month,"Yes"
+4443-EMBNA,71,24.75,"Two year","No"
+6469-MRVET,1,20.20,"One year","No"
+0742-MOABM,4,50.05,Month-to-month,"Yes"
+5961-VUSRV,12,19.35,"One year","No"
+6778-JFCMK,24,50.60,"One year","No"
+6341-JVQGF,31,81.15,"One year","No"
+2232-DMLXU,1,55.20,Month-to-month,"Yes"
+4811-JBUVU,30,89.90,Month-to-month,"No"
+0945-TSONX,47,85.30,"Two year","No"
+2651-ZCBXV,54,108.00,"Two year","No"
+3316-UWXUY,50,93.50,Month-to-month,"No"
+8937-RDTHP,1,84.60,Month-to-month,"Yes"
+7083-MIOPC,72,20.25,"Two year","No"
+1984-GPTEH,29,25.15,Month-to-month,"No"
+1251-KRREG,2,54.40,Month-to-month,"Yes"
+0621-JFHOL,10,29.60,"Two year","No"
+9903-LYSAB,18,73.15,Month-to-month,"No"
+0094-OIFMO,11,95.00,Month-to-month,"Yes"
+9227-UAQFT,16,19.75,"Two year","No"
+7301-ABVAD,72,86.60,"Two year","No"
+6614-FHDBO,72,109.20,"Two year","No"
+7576-ASEJU,41,74.70,"One year","No"
+9058-HRZSV,65,94.40,Month-to-month,"No"
+4522-AKYLR,13,54.80,Month-to-month,"No"
+0221-WMXNQ,4,75.35,Month-to-month,"No"
+0303-UNCIP,41,65.00,"One year","No"
+9947-OTFQU,15,74.40,Month-to-month,"Yes"
+0322-YINQP,1,48.55,Month-to-month,"Yes"
+0959-WHOKV,42,99.00,"One year","No"
+4075-JFPGR,51,93.50,"One year","No"
+4629-NRXKX,2,70.40,Month-to-month,"Yes"
+9514-JDSKI,1,40.20,Month-to-month,"Yes"
+3282-ZISZV,32,83.70,"One year","No"
+3675-YDUPJ,10,19.85,Month-to-month,"No"
+4111-BNXIF,67,59.55,"Two year","No"
+7017-VFHAY,61,115.10,"Two year","No"
+6655-LHBYW,50,114.35,"One year","No"
+4959-JOSRX,2,44.60,Month-to-month,"Yes"
+5046-NUHWD,29,45.00,Month-to-month,"No"
+7273-TEFQD,3,41.15,Month-to-month,"Yes"
+3606-TWKGI,13,106.90,Month-to-month,"Yes"
+7529-ZDFXI,57,89.85,Month-to-month,"No"
+7605-BDWDC,31,49.85,"Two year","No"
+1950-KSVVJ,45,113.30,"One year","No"
+0123-CRBRT,61,88.10,"Two year","No"
+6292-TOSSS,50,24.90,"Two year","No"
+3197-ARFOY,19,105.00,Month-to-month,"No"
+6323-AYBRX,59,19.35,"Two year","Yes"
+7014-ZZXAW,71,24.25,"Two year","No"
+4385-GZQXV,16,94.45,Month-to-month,"Yes"
+7633-MVPUY,57,59.75,"Two year","No"
+6366-ZGQGL,1,24.80,Month-to-month,"Yes"
+4716-HHKQH,20,107.05,Month-to-month,"No"
+5940-AHUHD,1,70.60,Month-to-month,"Yes"
+6432-TWQLB,5,85.40,Month-to-month,"Yes"
+4484-GLZOU,52,105.05,Month-to-month,"Yes"
+3179-GBRWV,21,64.95,Month-to-month,"No"
+8645-KWHJO,14,55.00,Month-to-month,"No"
+4130-MZLCC,5,50.55,Month-to-month,"No"
+0314-TKOSI,6,55.15,Month-to-month,"No"
+8229-MYEJZ,10,51.20,Month-to-month,"No"
+2080-SRCDE,1,25.40,Month-to-month,"No"
+9577-WJVCQ,68,54.45,Month-to-month,"No"
+9512-UIBFX,18,95.15,Month-to-month,"Yes"
+6202-DYYFX,22,76.00,"One year","No"
+3808-HFKDE,20,44.35,Month-to-month,"No"
+5583-SXDAG,1,70.00,Month-to-month,"Yes"
+3488-PGMQJ,8,74.50,Month-to-month,"Yes"
+3580-REOAC,10,44.85,Month-to-month,"Yes"
+7534-BFESC,24,76.10,Month-to-month,"Yes"
+3727-OWVYD,35,61.20,"One year","No"
+2294-SALNE,23,86.80,"One year","No"
+4847-TAJYI,6,89.35,Month-to-month,"No"
+1563-IWQEX,12,19.70,Month-to-month,"No"
+8203-XJZRC,1,20.25,Month-to-month,"No"
+6556-DBKZF,71,76.05,"Two year","No"
+6851-WEFYX,35,100.80,Month-to-month,"No"
+2985-JUUBZ,40,74.55,Month-to-month,"No"
+6390-DSAZX,1,73.60,Month-to-month,"Yes"
+0895-LMRSF,23,64.90,"One year","No"
+8098-LLAZX,4,95.45,Month-to-month,"Yes"
+8266-VBFQL,4,90.40,Month-to-month,"No"
+8181-YHCMF,68,60.30,"Two year","No"
+2240-HSJQD,38,81.85,Month-to-month,"No"
+1248-DYXUB,52,24.80,"Two year","No"
+0265-EDXBD,32,74.90,Month-to-month,"Yes"
+4115-BNPJY,29,75.55,"Two year","No"
+3167-SNQPL,38,101.15,Month-to-month,"No"
+4091-TVOCN,48,78.75,"One year","No"
+1098-TDVUQ,1,19.25,Month-to-month,"No"
+7277-OZCGZ,22,89.05,Month-to-month,"No"
+1557-EMYVT,43,115.05,"Two year","No"
+2799-ARNLO,5,69.35,Month-to-month,"No"
+7563-BIUPC,5,80.60,Month-to-month,"Yes"
+5027-YOCXN,51,110.05,"One year","No"
+3973-SKMLN,71,19.90,"Two year","No"
+2321-OMBXY,38,80.30,"One year","Yes"
+2840-XANRC,24,93.15,Month-to-month,"Yes"
+6745-JEFZB,35,91.50,Month-to-month,"No"
+5020-ZSTTY,54,82.45,"One year","Yes"
+9880-TDQAC,72,60.00,"Two year","No"
+8705-WZCYL,1,44.80,Month-to-month,"No"
+7102-JJVTX,9,48.60,"One year","No"
+8626-PTQGE,69,60.05,"Two year","No"
+4983-CLMLV,52,102.70,Month-to-month,"No"
+5701-YVSVF,11,82.90,Month-to-month,"No"
+5804-LEPIM,2,70.35,Month-to-month,"Yes"
+5697-GOMBF,28,35.90,Month-to-month,"No"
+2739-CACDQ,17,82.65,Month-to-month,"No"
+9385-EHGDO,35,19.85,"Two year","No"
+9498-FIMXL,8,19.20,"One year","No"
+2379-GYFLQ,46,94.90,"One year","No"
+0122-OAHPZ,7,73.85,Month-to-month,"Yes"
+2868-SNELZ,2,80.60,Month-to-month,"Yes"
+4322-RCYMT,68,75.80,"One year","Yes"
+6680-NENYN,43,104.60,"Two year","Yes"
+2088-IEBAU,68,88.15,"Two year","No"
+7982-VCELR,36,94.80,Month-to-month,"No"
+1343-EHPYB,63,103.40,Month-to-month,"Yes"
+6035-BXTTY,32,54.65,Month-to-month,"No"
+6885-PKOAM,71,85.75,"Two year","No"
+7520-HQWJU,66,67.45,Month-to-month,"No"
+9639-BUJXT,63,20.50,"One year","No"
+5924-SNGKP,41,20.25,"One year","No"
+0021-IKXGC,1,72.10,Month-to-month,"No"
+2034-GDRCN,2,90.40,Month-to-month,"Yes"
+8966-SNIZF,70,19.45,"Two year","No"
+6243-OZGFH,23,44.95,Month-to-month,"No"
+4654-DLAMQ,64,97.00,"One year","No"
+0513-RBGPE,37,62.80,"Two year","No"
+5160-UXJED,17,44.60,"One year","No"
+4115-NZRKS,7,89.15,Month-to-month,"No"
+0219-YTZUE,4,84.80,Month-to-month,"Yes"
+0623-IIHUG,21,41.90,Month-to-month,"Yes"
+4572-DVCGN,10,80.25,Month-to-month,"Yes"
+3351-NGXYI,16,54.10,Month-to-month,"No"
+8984-EYLLL,64,105.25,"Two year","No"
+9057-MSWCO,27,30.75,Month-to-month,"Yes"
+9833-TGFHX,42,97.10,"One year","No"
+9294-TDIPC,5,20.20,Month-to-month,"No"
+5229-DTFYB,41,98.80,"Two year","No"
+0104-PPXDV,58,50.30,"One year","No"
+5176-LMJXE,47,20.55,"Two year","No"
+3583-KRKMD,18,75.90,Month-to-month,"No"
+1010-DIAUQ,5,96.50,Month-to-month,"Yes"
+9069-LGEUL,23,59.95,Month-to-month,"No"
+7302-ZHMHP,1,19.15,Month-to-month,"No"
+9571-EDEBV,71,98.65,"One year","No"
+3520-FJGCV,72,112.60,"Two year","No"
+6563-VRERX,33,20.60,"One year","No"
+0259-GBZSH,2,85.65,Month-to-month,"Yes"
+6122-EFVKN,24,35.75,"Two year","No"
+2805-EDJPQ,56,99.75,"One year","No"
+6862-CQUMB,37,96.10,Month-to-month,"No"
+7156-MXBJE,43,85.10,"One year","No"
+6158-HDPXZ,1,25.35,Month-to-month,"No"
+9601-BRXPO,25,104.95,Month-to-month,"Yes"
+2863-IMQDR,61,89.65,"Two year","No"
+5686-CMAWK,17,86.75,"One year","No"
+5651-CRHKQ,41,86.20,"One year","No"
+6905-NIQIN,1,50.65,Month-to-month,"Yes"
+8204-YJCLA,72,64.80,"Two year","No"
+5167-ZFFMM,1,90.85,Month-to-month,"Yes"
+6583-SZVGP,48,108.10,"Two year","No"
+4895-TMWIR,11,19.95,Month-to-month,"Yes"
+0533-BNWKF,55,85.45,Month-to-month,"Yes"
+1708-PBBOA,42,54.75,"One year","No"
+8782-LKFPK,44,90.40,Month-to-month,"No"
+5522-JBWMO,1,44.00,Month-to-month,"No"
+3597-MVHJT,27,95.60,Month-to-month,"No"
+9774-NRNAU,27,84.80,Month-to-month,"No"
+0224-RLWWD,2,44.30,Month-to-month,"No"
+9967-ATRFS,19,19.90,Month-to-month,"No"
+3951-NJCVI,42,95.05,Month-to-month,"No"
+2977-CEBSX,66,90.05,"Two year","No"
+0177-PXBAT,33,109.90,Month-to-month,"No"
+6599-CEBNN,34,73.95,Month-to-month,"Yes"
+2519-ERQOJ,33,54.60,Month-to-month,"No"
+5876-QMYLD,23,20.05,"One year","No"
+2277-AXSDC,32,19.75,"One year","No"
+9442-JTWDL,11,20.05,"One year","No"
+0979-PHULV,69,99.45,Month-to-month,"Yes"
+3067-SVMTC,68,55.90,"One year","No"
+5495-GPSRW,20,19.70,"Two year","No"
+7606-BPHHN,72,19.80,"Two year","No"
+4742-DRORA,60,95.40,"One year","No"
+0111-KLBQG,32,93.95,Month-to-month,"No"
+4800-VHZKI,1,19.90,Month-to-month,"Yes"
+7989-CHGTL,1,19.60,Month-to-month,"Yes"
+0334-GDDSO,3,81.35,Month-to-month,"Yes"
+4163-NCJAK,46,24.45,"One year","No"
+5233-AOZUF,29,74.95,Month-to-month,"No"
+5973-EJGDP,51,87.35,Month-to-month,"No"
+1996-DBMUS,48,70.65,Month-to-month,"No"
+7916-VCCPB,16,73.25,Month-to-month,"No"
+4686-GEFRM,70,98.70,"Two year","No"
+5249-QYHEX,40,24.80,"Two year","No"
+0578-SKVMF,22,83.30,Month-to-month,"Yes"
+5564-NEMQO,1,75.30,Month-to-month,"Yes"
+2233-FAGXV,5,24.30,Month-to-month,"No"
+5605-IYGFG,7,69.85,Month-to-month,"No"
+7663-ZTEGJ,29,100.55,"One year","No"
+3935-TBRZZ,44,25.70,"One year","No"
+8111-BKVDS,10,40.70,Month-to-month,"No"
+2055-SIFSS,55,51.65,Month-to-month,"No"
+2806-MLNTI,52,105.10,"One year","No"
+8734-DKSTZ,10,85.95,Month-to-month,"No"
+4360-PNRQB,18,75.60,Month-to-month,"No"
+6152-ONASV,68,58.25,"One year","No"
+9063-ZGTUY,61,19.40,Month-to-month,"Yes"
+7781-HVGMK,72,65.20,"Two year","No"
+2181-UAESM,2,53.45,Month-to-month,"No"
+2957-LOLHO,12,45.40,Month-to-month,"Yes"
+6048-NJXHX,41,19.75,"Two year","No"
+2320-SLKMB,26,44.45,Month-to-month,"No"
+4980-URKXC,36,20.85,"One year","No"
+4376-KFVRS,72,114.05,"Two year","No"
+5886-VLQVU,35,89.85,Month-to-month,"No"
+3577-AMVUX,1,55.05,Month-to-month,"No"
+0771-WLCLA,16,112.95,Month-to-month,"No"
+5628-RKIFK,49,101.55,Month-to-month,"No"
+0206-TBWLC,54,114.65,"One year","No"
+2937-FTHUR,18,64.80,Month-to-month,"No"
+1910-FMXJM,36,80.40,Month-to-month,"No"
+7752-XUSCI,60,105.90,Month-to-month,"Yes"
+4110-PFEUZ,1,69.55,Month-to-month,"Yes"
+0732-OCQOC,52,25.05,"Two year","No"
+5168-MSWXT,8,94.75,Month-to-month,"No"
+1090-ESELR,72,105.50,"Two year","No"
+8592-PLTMQ,64,24.70,"One year","No"
+5760-WRAHC,22,69.75,Month-to-month,"No"
+8847-GEOOQ,60,60.20,Month-to-month,"No"
+0256-LTHVJ,28,81.05,Month-to-month,"Yes"
+4785-FCIFB,61,24.40,"Two year","No"
+8313-NDOIA,24,104.15,Month-to-month,"No"
+5149-CUZUJ,28,92.90,"One year","No"
+0942-KOWSM,30,80.80,"Two year","No"
+4237-CLSMM,2,20.00,Month-to-month,"No"
+1452-VOQCH,1,75.10,Month-to-month,"No"
+4719-UMSIY,6,19.65,Month-to-month,"No"
+6614-VBEGU,24,69.45,Month-to-month,"No"
+0880-TKATG,4,101.15,Month-to-month,"Yes"
+3811-VBYBZ,7,99.80,Month-to-month,"Yes"
+1480-BKXGA,72,116.05,"Two year","No"
+2996-XAUVF,70,40.05,"Two year","No"
+9076-AXYIK,64,102.10,"Two year","No"
+5968-XQIVE,72,89.70,"One year","No"
+8896-RAZCR,44,19.90,"Two year","No"
+4640-UHDOS,13,55.95,Month-to-month,"Yes"
+4933-IKULF,17,20.65,"One year","No"
+3583-EKAPL,1,55.00,Month-to-month,"Yes"
+1304-BCCFO,9,70.05,Month-to-month,"No"
+4104-PVRPS,24,53.60,Month-to-month,"No"
+9399-APLBT,1,74.70,Month-to-month,"Yes"
+2359-KMGLI,24,80.25,Month-to-month,"Yes"
+3780-DDGSE,35,76.05,Month-to-month,"No"
+4431-EDMIQ,7,75.70,Month-to-month,"No"
+0306-JAELE,5,96.10,Month-to-month,"Yes"
+6227-HWPWX,15,69.00,Month-to-month,"Yes"
+0486-LGCCH,11,19.65,"Two year","No"
+0447-BEMNG,48,45.30,Month-to-month,"Yes"
+4612-SSVHJ,20,81.45,Month-to-month,"No"
+5168-MQQCA,72,108.50,"One year","No"
+5949-XIKAE,8,83.55,Month-to-month,"Yes"
+7971-HLVXI,72,84.50,"Two year","No"
+9094-AZPHK,15,100.15,Month-to-month,"No"
+3649-JPUGY,72,88.60,"Two year","No"
+4472-LVYGI,0,52.55,"Two year","No"
+8372-JUXUI,1,74.35,Month-to-month,"Yes"
+3552-CTCYF,63,104.80,"Two year","No"
+6778-YSNIH,2,59.00,Month-to-month,"No"
+0388-EOPEX,2,74.40,Month-to-month,"Yes"
+5756-OZRIO,61,64.05,"One year","No"
+6579-JPICP,1,20.40,Month-to-month,"No"
+8205-OTCHB,22,43.75,"One year","Yes"
+4134-BSXLX,28,60.90,Month-to-month,"No"
+0505-SPOOW,70,19.80,"Two year","No"
+6235-VDHOM,5,28.45,Month-to-month,"Yes"
+7783-YKGDV,12,99.70,Month-to-month,"Yes"
+4374-YMUSQ,34,116.25,"One year","No"
+4513-CXYIX,71,80.70,"Two year","No"
+3957-HHLMR,70,65.20,"One year","No"
+7803-XOCCZ,52,84.05,Month-to-month,"No"
+5736-YEJAX,69,79.45,"Two year","No"
+5609-CEBID,20,94.10,Month-to-month,"Yes"
+8981-FJGLA,11,78.00,Month-to-month,"No"
+7218-HKQFK,2,94.20,Month-to-month,"Yes"
+4636-QRJKY,6,80.50,Month-to-month,"Yes"
+1135-LMECX,1,19.85,Month-to-month,"No"
+4332-MUOEZ,20,94.30,"One year","No"
+8535-SFUTN,61,106.45,Month-to-month,"No"
+5956-VKDTT,5,74.35,Month-to-month,"Yes"
+8677-HDZEE,56,105.45,Month-to-month,"No"
+2475-MROZF,30,95.00,Month-to-month,"No"
+9412-GHEEC,40,104.80,Month-to-month,"Yes"
+3482-ABPKK,28,54.30,"One year","No"
+6705-LXORM,5,70.05,Month-to-month,"No"
+0257-ZESQC,27,75.20,Month-to-month,"Yes"
+7531-GQHME,12,20.05,Month-to-month,"No"
+5174-ITUMV,67,105.40,"One year","No"
+4109-CYRBD,29,51.60,Month-to-month,"No"
+0913-XWSCN,55,85.50,Month-to-month,"No"
+6825-UYPFK,23,75.60,Month-to-month,"Yes"
+8397-MVTAZ,34,100.05,Month-to-month,"Yes"
+0750-EBAIU,52,91.25,"One year","No"
+8606-CIQUL,72,115.75,"Two year","No"
+3571-DPYUH,58,94.70,"One year","No"
+7601-GNDYK,35,19.60,"Two year","No"
+0356-OBMAC,56,99.90,"Two year","No"
+8067-NIOYM,24,21.10,"Two year","No"
+1403-GYAFU,70,20.05,"Two year","No"
+4234-XTNEA,2,79.95,Month-to-month,"No"
+1297-VQDRP,68,107.15,"One year","No"
+9282-IZGQK,1,85.00,Month-to-month,"Yes"
+5348-CAGXB,12,89.55,Month-to-month,"No"
+0621-HJWXJ,63,81.55,Month-to-month,"No"
+5844-QVTAT,33,58.45,"One year","No"
+8905-IAZPF,69,95.65,"One year","No"
+5394-MEITZ,60,80.60,"Two year","No"
+6859-QNXIQ,72,113.10,"Two year","No"
+2782-LFZVW,11,58.95,Month-to-month,"No"
+2866-IKBTM,1,19.55,Month-to-month,"No"
+1342-JPNKI,10,86.05,Month-to-month,"Yes"
+2817-NTQDO,13,45.55,Month-to-month,"Yes"
+7129-AZJDE,34,78.95,"One year","No"
+6986-IJDHX,39,86.30,Month-to-month,"Yes"
+2560-PPCHE,65,105.05,"One year","No"
+4676-MQUEA,50,101.90,"One year","No"
+8138-EALND,15,19.75,Month-to-month,"No"
+3580-HYCSP,72,110.30,"Two year","No"
+1352-HNSAW,72,115.60,"Two year","No"
+2075-PUEPR,55,19.35,"Two year","No"
+1982-FEBTD,23,25.60,"Two year","No"
+5301-GAUUY,32,80.35,Month-to-month,"Yes"
+5791-KAJFD,56,68.75,"One year","No"
+2654-VBVPB,1,19.90,Month-to-month,"No"
+1154-HYWWO,38,70.60,"One year","No"
+2501-XWWTZ,11,70.20,Month-to-month,"No"
+3716-UVSPD,1,49.30,Month-to-month,"No"
+6815-ABQFQ,56,107.25,"One year","No"
+7343-EOBEU,3,23.60,Month-to-month,"No"
+3701-SFMUH,7,69.70,Month-to-month,"No"
+6103-LIANB,59,99.50,"Two year","No"
+7319-VENRZ,7,64.30,Month-to-month,"No"
+5846-NEQVZ,71,70.85,"Two year","No"
+6967-QIQRV,15,101.90,"One year","No"
+5781-RFZRP,71,73.50,"Two year","No"
+0939-YAPAF,35,100.25,Month-to-month,"Yes"
+0308-IVGOK,11,40.40,"One year","No"
+7293-LSCDV,60,19.25,"Two year","No"
+7025-WCBNE,47,59.60,"Two year","No"
+5756-JYOJT,11,64.90,"One year","No"
+4710-FDUIZ,56,100.30,"One year","Yes"
+6030-REHUX,28,110.85,Month-to-month,"No"
+9548-LIGTA,61,81.05,"Two year","No"
+5150-LJNSR,31,98.05,"One year","No"
+8270-RKSAP,9,70.50,Month-to-month,"No"
+6522-YRBXD,35,94.55,Month-to-month,"No"
+2640-LYMOV,2,19.65,Month-to-month,"No"
+1218-VKFPE,12,19.00,Month-to-month,"Yes"
+3627-FHKBK,1,75.30,Month-to-month,"Yes"
+2865-TCHJW,4,89.20,Month-to-month,"Yes"
+1423-BMPBQ,1,19.00,Month-to-month,"No"
+2393-DIVAI,3,20.00,Month-to-month,"No"
+5192-EBGOV,1,85.70,Month-to-month,"Yes"
+4568-KNYWR,52,63.25,"Two year","No"
+8752-IMQOS,5,20.10,"One year","No"
+0742-LAFQK,72,99.15,"Two year","No"
+0795-LAFGP,71,90.40,"Two year","No"
+0619-OLYUR,72,111.90,"Two year","No"
+5512-IDZEI,46,24.90,"One year","No"
+0459-SPZHJ,63,83.50,"Two year","No"
+0215-BQKGS,30,84.30,Month-to-month,"No"
+9244-ZVAPM,1,45.60,Month-to-month,"No"
+0719-SYFRB,12,61.65,Month-to-month,"Yes"
+8208-EUMTE,16,54.85,"Two year","No"
+5172-MIGPM,4,65.55,Month-to-month,"No"
+1710-RCXUS,51,90.35,"One year","No"
+0374-FIUCA,65,20.40,"Two year","No"
+5839-SUYVZ,16,74.55,Month-to-month,"No"
+5173-ZXXXL,2,19.95,"One year","No"
+1096-ADRUX,66,74.25,"One year","No"
+2001-MCUUW,46,108.65,"Two year","No"
+2731-GJRDG,32,109.55,"One year","No"
+4723-BEGSG,72,86.65,"Two year","No"
+6516-NKQBO,38,81.00,"Two year","No"
+8672-OAUPW,51,47.85,"One year","No"
+8207-DMRVL,72,114.55,"Two year","No"
+3419-SNJJD,65,105.25,Month-to-month,"Yes"
+6543-CPZMK,9,29.95,Month-to-month,"Yes"
+4765-OXPPD,9,65.00,Month-to-month,"Yes"
+2804-ETQDK,66,20.55,"Two year","No"
+6689-VRRTK,44,109.80,"One year","No"
+7138-GIRSH,50,69.50,"Two year","No"
+9396-ZSFLL,15,48.85,Month-to-month,"No"
+6464-KEXXH,8,25.25,Month-to-month,"No"
+7134-MJPDY,66,102.85,"One year","No"
+5240-CAOYT,57,87.55,Month-to-month,"No"
+4059-IIEBK,7,78.55,Month-to-month,"No"
+4881-JVQOD,10,34.55,Month-to-month,"No"
+0516-UXRMT,62,92.05,"One year","No"
+4851-BQDNX,40,85.05,"One year","No"
+5148-HKFIR,20,19.70,"Two year","No"
+1009-IRMNA,7,20.00,Month-to-month,"Yes"
+3003-CMDUU,25,95.15,Month-to-month,"No"
+5016-IBERQ,23,84.25,Month-to-month,"No"
+6797-UCJHZ,66,104.60,"One year","No"
+2469-DTSGX,72,111.65,"Two year","No"
+4554-YGZIH,49,90.05,Month-to-month,"Yes"
+5099-BAILX,43,110.75,Month-to-month,"Yes"
+9931-KGHOA,46,55.00,Month-to-month,"No"
+1775-KWJKQ,72,89.85,"Two year","No"
+7665-VIGUD,10,20.35,"One year","No"
+9411-TPQQV,40,54.55,"One year","No"
+7207-RMRDB,65,105.50,Month-to-month,"Yes"
+7954-MLBUN,31,99.45,"Two year","No"
+2077-DDHJK,68,70.90,"Two year","No"
+4913-EHYUI,56,104.55,"One year","Yes"
+0195-IESCP,10,85.25,Month-to-month,"Yes"
+9574-BOSMD,68,25.40,"Two year","No"
+4580-TMHJU,43,56.15,Month-to-month,"Yes"
+0970-ETWGE,1,89.55,Month-to-month,"Yes"
+4908-XAXAY,49,89.85,"One year","No"
+8404-VLQFB,15,25.25,Month-to-month,"No"
+1626-ERCMM,20,94.55,Month-to-month,"Yes"
+0887-HJGAR,1,45.70,Month-to-month,"Yes"
+2391-IPLOP,50,69.65,"One year","No"
+5644-PDMZC,2,89.50,Month-to-month,"Yes"
+3509-GWQGF,24,70.00,Month-to-month,"No"
+9576-ANLXO,3,69.55,Month-to-month,"Yes"
+2024-BASKD,1,74.60,Month-to-month,"Yes"
+5845-BZZIB,35,20.10,"Two year","No"
+1140-UKVZG,17,24.80,Month-to-month,"No"
+4160-AMJTL,8,19.65,Month-to-month,"Yes"
+5183-SNMJQ,10,95.10,Month-to-month,"No"
+8100-PNJMH,68,88.85,"Two year","No"
+7838-LAZFO,45,78.80,"One year","No"
+4464-JCOLN,2,19.85,"One year","Yes"
+2085-JVGAD,37,20.35,Month-to-month,"No"
+5650-VDUDS,4,24.25,Month-to-month,"Yes"
+8095-WANWK,10,45.25,Month-to-month,"No"
+3030-ZKIWL,1,20.05,Month-to-month,"No"
+9565-FLVCG,65,69.55,"Two year","No"
+8755-OGKNA,57,19.50,"Two year","No"
+2800-VEQXM,3,74.75,Month-to-month,"No"
+7538-GWHML,2,69.65,Month-to-month,"Yes"
+5533-RJFTJ,49,30.20,Month-to-month,"No"
+3859-CVCET,4,45.65,Month-to-month,"Yes"
+0214-JHPFW,70,57.80,"Two year","No"
+5642-MHDQT,53,19.85,"One year","No"
+3088-FVYWK,53,25.55,"Two year","No"
+3276-HDUEG,1,75.05,Month-to-month,"Yes"
+9092-GDZKO,22,24.85,Month-to-month,"No"
+0823-HSCDJ,52,49.15,Month-to-month,"Yes"
+3729-OWRVL,65,110.35,"Two year","No"
+2324-AALNO,48,24.55,"One year","No"
+0822-GAVAP,2,34.70,Month-to-month,"Yes"
+5760-IFJOZ,3,107.95,Month-to-month,"No"
+2826-UWHIS,45,81.40,Month-to-month,"No"
+1448-PWKYE,1,80.00,Month-to-month,"Yes"
+7501-IWUNG,61,73.80,"Two year","No"
+4957-TREIR,3,64.40,Month-to-month,"No"
+7251-LJBQN,40,103.75,"One year","No"
+8040-MNRTF,1,71.10,Month-to-month,"No"
+1536-HBSWP,1,49.90,Month-to-month,"No"
+5313-FPXWG,51,24.60,"One year","No"
+0067-DKWBL,2,49.25,Month-to-month,"Yes"
+0946-FKYTX,52,30.10,"One year","No"
+5076-YVXCM,51,83.40,Month-to-month,"No"
+8262-COGGB,1,20.45,Month-to-month,"No"
+6663-JOCQO,31,75.25,"One year","No"
+9620-QJREV,47,20.55,"One year","No"
+2276-YDAVZ,3,75.10,Month-to-month,"Yes"
+2682-KEVRP,22,20.05,"One year","No"
+2480-JZOSN,1,20.65,Month-to-month,"No"
+0078-XZMHT,72,85.15,"Two year","No"
+5896-NPFWW,3,50.15,Month-to-month,"Yes"
+9978-HYCIN,47,84.95,"One year","No"
+8338-QIUNR,72,66.50,"Two year","No"
+1525-LNLOJ,66,63.30,"Two year","No"
+9450-TRJUU,35,83.15,Month-to-month,"No"
+1766-GKNMI,29,84.90,Month-to-month,"No"
+6942-LBFDP,2,20.55,Month-to-month,"No"
+1456-TWCGB,4,49.25,Month-to-month,"No"
+7133-VBDCG,25,79.85,Month-to-month,"Yes"
+7596-ZYWBB,65,59.60,"Two year","No"
+8329-UTMVM,27,104.65,"One year","No"
+3014-WJKSM,29,75.30,Month-to-month,"No"
+3347-YJZZE,29,80.10,Month-to-month,"No"
+1029-QFBEN,1,19.55,Month-to-month,"Yes"
+7929-DMBCV,20,81.00,Month-to-month,"No"
+9661-JALZV,58,24.70,"Two year","No"
+5433-KYGHE,14,86.00,Month-to-month,"No"
+4312-KFRXN,72,25.40,"Two year","No"
+5575-TPIZQ,46,89.15,Month-to-month,"No"
+0114-IGABW,71,58.25,"Two year","No"
+9944-AEXBM,32,85.65,Month-to-month,"No"
+1853-ARAAQ,26,50.35,Month-to-month,"No"
+6952-OMNWB,68,80.35,Month-to-month,"No"
+4697-LUPSU,2,20.20,"One year","No"
+8434-VGEQQ,61,20.55,"Two year","No"
+4952-YSOGZ,4,85.95,Month-to-month,"Yes"
+1589-AGTLK,3,45.35,Month-to-month,"Yes"
+5244-IRFIH,33,94.50,Month-to-month,"Yes"
+6549-YMFAW,9,21.25,Month-to-month,"No"
+4950-HKQTE,22,26.25,"Two year","No"
+6786-OBWQR,5,80.85,Month-to-month,"No"
+2684-EIWEO,30,91.70,Month-to-month,"Yes"
+2753-JMMCV,65,74.20,"Two year","No"
+6439-GTPCA,45,87.25,Month-to-month,"Yes"
+6621-YOBKI,5,20.35,Month-to-month,"No"
+1216-JWVUX,25,75.50,Month-to-month,"No"
+7564-GHCVB,72,79.05,"Two year","No"
+1173-NOEYG,27,90.15,Month-to-month,"No"
+7595-EHCDL,32,50.60,Month-to-month,"No"
+6647-ZEDXT,30,110.45,"One year","No"
+2521-NPUZR,70,101.00,"Two year","No"
+1307-TVUFB,42,79.35,Month-to-month,"No"
+7503-MIOGA,72,89.85,"Two year","No"
+4381-MHQDC,47,65.00,"Two year","No"
+6923-JHPMP,2,80.45,Month-to-month,"No"
+5138-WVKYJ,10,98.55,Month-to-month,"Yes"
+4018-PPNDW,61,24.10,"Two year","No"
+1635-FJFCC,5,44.05,Month-to-month,"No"
+2499-AJYUA,72,110.80,"Two year","No"
+6919-ELBGL,72,114.95,"Two year","No"
+3966-HRMZA,3,75.05,Month-to-month,"No"
+6425-JWTDV,48,19.25,"Two year","No"
+8405-IGQFX,63,90.05,"One year","No"
+8224-IVVPA,27,56.70,Month-to-month,"No"
+9477-LGWQI,70,80.15,"Two year","No"
+1410-RSCMR,7,71.35,Month-to-month,"No"
+3115-CZMZD,0,20.25,"Two year","No"
+0139-IVFJG,2,90.35,Month-to-month,"No"
+6683-VLCTZ,20,98.55,Month-to-month,"Yes"
+5730-DBDSI,66,19.70,"Two year","No"
+0030-FNXPP,3,19.85,Month-to-month,"No"
+2189-WWOEW,15,85.90,Month-to-month,"Yes"
+5684-FJVYR,72,90.35,"Two year","No"
+4013-GUXND,1,20.80,Month-to-month,"No"
+1894-IGFSG,22,89.25,Month-to-month,"Yes"
+7379-POKDZ,3,70.30,Month-to-month,"Yes"
+1266-NZYUI,72,66.85,"Two year","No"
+7969-FFOWG,65,19.90,"Two year","No"
+4718-DHSMV,11,35.80,Month-to-month,"No"
+5175-WLYXL,22,78.85,Month-to-month,"No"
+7817-OMJNA,14,20.40,"One year","No"
+8728-SKJLR,41,74.25,Month-to-month,"No"
+3137-NYQQI,17,64.80,"One year","No"
+7706-DZNKK,11,20.45,Month-to-month,"No"
+0236-HFWSV,15,93.35,Month-to-month,"Yes"
+3900-AQPHZ,1,19.90,Month-to-month,"Yes"
+5842-POCOP,5,88.90,Month-to-month,"Yes"
+2037-XJFUP,33,95.80,"One year","Yes"
+8823-RLPWL,72,110.65,"Two year","No"
+9505-SQFSW,3,40.30,Month-to-month,"No"
+7314-OXENN,2,82.00,Month-to-month,"Yes"
+3758-CKOQL,59,107.00,"One year","No"
+0322-CHQRU,2,45.35,Month-to-month,"Yes"
+5676-CFLYY,71,73.35,"Two year","No"
+7521-AFHAB,5,44.80,Month-to-month,"No"
+0285-INHLN,27,54.75,Month-to-month,"No"
+4678-DVQEO,1,52.20,Month-to-month,"Yes"
+5125-CNDSP,63,40.60,"One year","No"
+0691-IFBQW,46,110.00,"One year","Yes"
+4992-LTJNE,72,55.30,"Two year","No"
+2202-OUTMO,34,60.85,Month-to-month,"No"
+0810-BDHAW,24,78.40,"One year","No"
+0229-LFJAF,72,69.65,"Two year","No"
+7131-ZQZNK,60,59.85,"Two year","No"
+3442-ZHHCC,68,76.90,"One year","No"
+5726-CVNYA,8,19.85,"Two year","No"
+9871-ELEYA,34,67.65,"Two year","No"
+4257-GAESD,6,45.00,Month-to-month,"No"
+5173-WXOQV,2,64.20,Month-to-month,"No"
+2040-OBMLJ,31,81.70,"One year","No"
+6286-ZHAOK,20,25.55,Month-to-month,"No"
+3807-XHCJH,1,20.00,Month-to-month,"No"
+3009-JWMPU,62,96.75,"One year","Yes"
+5671-RQRLP,70,75.65,"Two year","No"
+1450-GALXR,10,98.50,Month-to-month,"Yes"
+8859-AXJZP,39,23.80,"Two year","No"
+3174-AKMAS,46,64.20,"Two year","No"
+3138-BKYAV,6,85.35,Month-to-month,"Yes"
+9926-PJHDQ,72,76.80,"Two year","No"
+7382-DFJTU,18,55.20,Month-to-month,"No"
+2798-NYLMZ,71,108.55,"Two year","No"
+4289-DTDKW,40,101.30,Month-to-month,"Yes"
+1820-TQVEV,1,69.55,Month-to-month,"Yes"
+2239-JALAW,58,103.25,"One year","Yes"
+4853-RULSV,70,104.00,"Two year","Yes"
+8098-TDCBU,42,25.25,"Two year","No"
+3551-GAEGL,34,30.40,"One year","No"
+4785-NKHCX,5,20.05,Month-to-month,"No"
+3196-NVXLZ,25,84.60,Month-to-month,"No"
+6275-YDUVO,2,86.20,Month-to-month,"Yes"
+0036-IHMOT,55,103.70,"One year","No"
+0115-TFERT,21,111.20,Month-to-month,"Yes"
+4178-EGMON,70,88.00,"Two year","No"
+4220-TINQT,61,106.35,Month-to-month,"No"
+5318-YKDPV,43,79.15,"Two year","No"
+7975-TZMLR,47,103.10,"One year","No"
+0295-QVKPB,5,63.95,Month-to-month,"No"
+4335-BSMJS,62,25.80,"Two year","No"
+2311-QYMUQ,16,89.45,Month-to-month,"Yes"
+3643-AHCFP,7,95.60,Month-to-month,"Yes"
+9146-JRIOX,14,25.55,Month-to-month,"No"
+3104-OWCGK,60,90.95,"One year","Yes"
+5337-IIWKZ,34,44.85,Month-to-month,"No"
+9101-BWFSS,50,108.55,"One year","Yes"
+9650-VBUOG,38,25.05,"Two year","No"
+3487-EARAT,70,74.10,"One year","No"
+2672-TGEFF,37,88.80,Month-to-month,"No"
+9231-ZJYAM,4,78.85,Month-to-month,"Yes"
+4250-WAROZ,60,93.25,Month-to-month,"No"
+8184-WMOFI,62,71.40,"One year","No"
+6982-SSHFK,1,44.40,Month-to-month,"Yes"
+6092-QZVPP,36,79.20,Month-to-month,"No"
+4625-LAMOB,44,20.40,"Two year","No"
+0727-BMPLR,55,100.00,"One year","Yes"
+0392-BZIUW,72,105.00,"Two year","No"
+1038-ZAGBI,12,19.80,"One year","Yes"
+6549-NNDYT,13,30.85,Month-to-month,"No"
+3027-ZTDHO,1,89.90,Month-to-month,"Yes"
+0422-OHQHQ,15,20.55,"One year","No"
+6916-HIJSE,65,84.85,"Two year","No"
+2316-ESMLS,12,33.15,"One year","No"
+9778-OGKQZ,72,92.00,"Two year","No"
+7408-OFWXJ,72,89.80,"Two year","No"
+6007-TCTST,72,115.80,"Two year","No"
+2252-NKNSI,52,85.15,"Two year","No"
+8713-IGZSO,2,24.85,Month-to-month,"No"
+7905-TVXTA,5,64.35,Month-to-month,"No"
+7695-PKLCZ,68,20.50,"Two year","No"
+2382-BCKQJ,62,100.15,"One year","Yes"
+8374-UULRV,72,86.05,"Two year","No"
+2207-NHRJK,1,50.80,Month-to-month,"Yes"
+3224-DFQNQ,66,89.00,"One year","No"
+5275-PMFUT,72,64.80,"Two year","No"
+4795-UXVCJ,26,19.80,"One year","No"
+9777-IQHWP,64,93.40,"Two year","No"
+0947-MUGVO,20,73.65,Month-to-month,"Yes"
+9944-HKVVB,3,95.10,Month-to-month,"Yes"
+4124-MMETB,22,94.65,Month-to-month,"Yes"
+3671-SHRSP,4,80.60,Month-to-month,"Yes"
+0979-MOZQI,62,39.00,"Two year","No"
+2732-ISEZX,5,20.50,Month-to-month,"No"
+3313-QKNKB,59,85.55,"One year","Yes"
+0323-XWWTN,3,26.40,"Two year","No"
+1937-OTUKY,72,98.20,"Two year","No"
+1573-LGXBA,57,97.55,"One year","No"
+1764-VUUMT,66,19.95,"Two year","No"
+5073-WXOYN,60,50.80,Month-to-month,"Yes"
+4713-ZBURT,45,99.70,"Two year","No"
+3050-GBUSH,3,34.80,Month-to-month,"No"
+0207-MDKNV,15,105.10,Month-to-month,"Yes"
+7876-AEHIG,51,60.15,"One year","No"
+7945-HLKEA,60,64.75,"One year","No"
+9342-VNIMQ,33,54.65,Month-to-month,"No"
+9851-KIELU,10,110.10,Month-to-month,"Yes"
+3523-BRGUW,26,19.30,"One year","No"
+3908-BLSYF,6,83.90,Month-to-month,"Yes"
+3199-NPKCN,67,111.25,"One year","No"
+5170-PTRKA,49,35.80,"One year","No"
+4661-NJEUX,1,20.05,Month-to-month,"No"
+2123-AGEEN,7,84.35,Month-to-month,"No"
+1258-YMZNM,27,110.50,"One year","No"
+0048-LUMLS,37,91.20,"One year","No"
+7549-MYGPK,63,100.55,Month-to-month,"Yes"
+5898-IGSLP,31,89.30,Month-to-month,"No"
+3804-RVTGV,50,103.85,Month-to-month,"Yes"
+6259-WJQLC,32,81.10,Month-to-month,"No"
+9227-LUNBG,1,24.60,Month-to-month,"Yes"
+7997-EASSD,63,81.20,"One year","No"
+0730-KOAVE,30,94.30,Month-to-month,"No"
+8975-SKGRX,71,116.10,"Two year","No"
+0678-RLHVP,53,105.55,"Two year","No"
+4315-MURBD,12,98.90,Month-to-month,"Yes"
+2267-FPIMA,50,94.40,Month-to-month,"No"
+1051-GEJLJ,2,19.50,Month-to-month,"No"
+9734-YWGEX,9,98.30,Month-to-month,"Yes"
+2719-BDAQO,17,93.85,Month-to-month,"Yes"
+5285-MVEHD,56,105.60,"One year","No"
+0379-DJQHR,67,81.35,"Two year","No"
+0781-LKXBR,9,100.50,Month-to-month,"Yes"
+5543-QDCRY,4,56.40,Month-to-month,"No"
+0297-RBCSG,19,65.35,"One year","No"
+4694-PHWFW,8,19.95,Month-to-month,"No"
+0835-JKADZ,71,111.25,"Two year","No"
+1907-UBQFC,10,72.85,Month-to-month,"Yes"
+7508-SMHXL,15,89.00,Month-to-month,"No"
+3865-YIOTT,72,106.10,"One year","No"
+5993-BQHEA,12,20.05,"One year","No"
+6024-RUGGH,72,25.20,"Two year","No"
+6513-EECDB,1,73.55,Month-to-month,"Yes"
+3956-CJUST,23,75.40,Month-to-month,"No"
+4079-WWQQQ,72,65.55,"Two year","No"
+6103-BOCOU,26,80.70,Month-to-month,"No"
+5149-TGWDZ,21,104.55,"One year","No"
+7471-WNSUF,60,24.15,"One year","No"
+8942-DBMHZ,12,20.45,Month-to-month,"No"
+4301-VVZKA,16,75.40,Month-to-month,"No"
+9199-PWQVC,63,79.70,"One year","No"
+4824-GUCBY,22,81.70,Month-to-month,"No"
+5393-HJZSM,32,76.30,Month-to-month,"No"
+7074-IEVOJ,3,79.40,Month-to-month,"Yes"
+9625-QSTYE,13,81.15,Month-to-month,"Yes"
+0862-PRCBS,68,103.75,"Two year","No"
+8812-ZRHFP,30,86.45,"One year","No"
+5146-CBVOE,16,75.10,Month-to-month,"No"
+0454-OKRCT,33,80.60,"Two year","No"
+5787-KXGIY,72,19.30,"Two year","No"
+4750-ZRXIU,4,84.60,Month-to-month,"Yes"
+4198-VFOEA,12,33.60,"One year","No"
+6630-UJZMY,4,83.25,Month-to-month,"No"
+5709-LVOEQ,0,80.85,"Two year","No"
+6400-BWQKW,6,79.05,Month-to-month,"Yes"
+2692-AQCPF,65,108.05,"One year","No"
+0347-UBKUZ,15,19.90,Month-to-month,"No"
+0835-DUUIQ,24,21.05,"One year","No"
+0811-GSDTP,13,30.15,Month-to-month,"No"
+7567-ECMCM,24,79.85,Month-to-month,"No"
+6115-ZTBFQ,72,65.50,"Two year","No"
+6353-BRMMA,54,104.10,Month-to-month,"No"
+6680-WKXRZ,3,74.40,Month-to-month,"Yes"
+6231-WFGFH,4,20.50,Month-to-month,"No"
+9904-EHEVJ,32,91.35,Month-to-month,"No"
+7028-DVOIQ,35,99.05,Month-to-month,"Yes"
+6169-PPETC,35,20.50,"Two year","No"
+4208-UFFGW,2,44.95,Month-to-month,"Yes"
+8584-KMVXD,8,75.60,Month-to-month,"No"
+8467-WYNSR,22,55.10,Month-to-month,"No"
+0851-DFJKB,15,58.95,Month-to-month,"No"
+5382-SOYZL,22,95.10,Month-to-month,"No"
+9448-REEVD,1,44.70,Month-to-month,"Yes"
+3261-CQXOL,71,25.45,"Two year","No"
+8388-FYNPZ,4,56.75,Month-to-month,"No"
+4002-BQWPQ,25,81.75,Month-to-month,"No"
+5651-YLPRD,32,86.10,Month-to-month,"No"
+2826-DXLQO,7,29.80,Month-to-month,"No"
+4378-BZYFP,17,20.50,"One year","No"
+9489-UTFKA,8,60.90,Month-to-month,"No"
+4849-PYRLQ,56,73.25,"Two year","No"
+9117-SHLZX,1,45.70,Month-to-month,"Yes"
+9889-TMAHG,8,100.30,Month-to-month,"Yes"
+4541-RMRLG,7,19.25,Month-to-month,"Yes"
+7764-BDPEE,3,20.85,Month-to-month,"No"
+3429-IFLEM,71,77.35,"Two year","No"
+3158-MOERK,2,96.00,Month-to-month,"Yes"
+7294-TMAOP,1,90.55,Month-to-month,"Yes"
+5002-GCQFH,49,93.85,Month-to-month,"No"
+0556-FJEGU,58,70.10,"Two year","No"
+8919-FYFQZ,44,30.35,Month-to-month,"Yes"
+0604-THJFP,59,75.95,"Two year","No"
+2834-JRTUA,71,108.05,"Two year","Yes"
+5875-YPQFJ,1,69.90,Month-to-month,"Yes"
+5879-SESNB,11,75.25,Month-to-month,"No"
+6646-QVXLR,62,103.75,"One year","Yes"
+6461-PPAXN,35,54.95,"One year","No"
+3318-ISQFQ,20,19.50,Month-to-month,"No"
+1106-HRLKZ,40,19.60,"Two year","No"
+2483-XSSMZ,39,47.85,"One year","No"
+8603-IJWDN,1,86.60,Month-to-month,"Yes"
+8165-ZJRNM,72,23.75,"Two year","No"
+9369-XFEHK,33,80.60,Month-to-month,"Yes"
+2604-XVDAM,12,43.80,Month-to-month,"No"
+3717-OFRTN,1,19.75,Month-to-month,"No"
+9046-JBFWA,27,19.15,Month-to-month,"No"
+3280-NMUVX,34,19.60,"One year","No"
+1206-EHBDD,56,80.30,"Two year","No"
+8361-LBRDI,58,24.35,"Two year","No"
+4883-KCPZJ,22,25.25,"Two year","No"
+9108-EQPNQ,10,26.10,"Two year","No"
+7277-KAMWT,13,20.00,"Two year","No"
+3842-IYKUE,35,85.30,Month-to-month,"Yes"
+6641-XRPSU,34,70.00,Month-to-month,"Yes"
+1374-DMZUI,4,94.30,Month-to-month,"Yes"
+2545-LXYVJ,72,20.70,"Two year","No"
+3234-VKACU,2,70.30,Month-to-month,"No"
